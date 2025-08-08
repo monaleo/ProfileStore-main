@@ -1,0 +1,5 @@
+{
+    "name":"monaleo/profilestore",
+    "className":"ModuleScript",
+    "filePaths":["ProfileStore.luau","default.project.json"]
+}
